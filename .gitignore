@@ -1,0 +1,51 @@
+# Node modules (always ignore)
+node_modules/
+
+# Environment variable files (sensitive data)
+.env
+.env.*  # in case you have .env.development, .env.production etc.
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Editor/IDE files
+.vscode/
+.idea/
+
+# Dependency caches
+package-lock.json yarn.lock
+.pnpm-debug.log*
+
+# Build output
+dist/
+build/
+tmp/
+temp/
+
+# Testing
+coverage/
+.nyc_output/
+
+# PM2 logs (if using PM2)
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Docker
+docker-compose.override.yml
+
+# TypeScript (if using)
+*.tsbuildinfo
+
+# Next.js or similar frameworks
+.next/
+out/
